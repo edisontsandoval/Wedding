@@ -21,23 +21,18 @@ Wedding details and RSVP site for August 9, 2027 at Stonefields Estate, Carleton
 6. In Apps Script, click **Deploy > New deployment**. Choose the type **Web app**, set **Execute as: Me** and **Who has access: Anyone**, then click **Deploy**.
 7. Copy the **Web app URL** (it ends in `/exec`) and send it to Claude. It gets added to the website so replies land in your sheet.
 
-### The Guest List tab
+### How replies work
 
-- Column A: each guest's full name, the way you know them.
-- Column B: how many extra people they may bring. Blank or `0` = just them, `1` = a partner (`Yes` also counts as 1), `3`, `4` or `5` = a family. The form shows that many name boxes, each with a Child tick box.
-- Families: one row for the person who replies for everyone. Don't give the spouse or children their own rows, or the family could reply twice.
-- If this tab has names in it, only those guests can RSVP. If it's empty, anyone with the link can.
-- The **RSVPs** tab keeps one row per invitation: everyone coming with that guest in "Coming with them" (children marked "(child)"), plus Headcount, Adults and Children columns for totals.
-- Names are only checked by the script. They never appear in the website's code.
+- Anyone with the website link can reply. Guests type their name the way they normally write it, in any language. Nothing is checked or blocked.
+- On the form, guests tick **My partner or a guest** (one name box) and/or **My children** (four name boxes, with a button to add up to eight).
+- The **RSVPs** tab keeps one row per reply: everyone coming with that guest in "Coming with them" (children marked "(child)"), plus **Headcount**, **Adults** and **Children** columns for totals.
+- Replying again with the same name updates that row instead of adding a new one.
 
-### Personal RSVP links
+### The Guest List tab (optional)
 
-1. Add your guests to the **Guest List** tab: name in column A, and in column B the number of extra people they may bring (blank or `0` for one person, `1` for a partner, `3` to `5` for a family). For a family, add only the person who will reply for everyone.
-2. Reload the sheet. A **Wedding RSVPs** menu appears at the top. Choose **Make personal links**.
-3. Each guest gets a private code in column D and their own link in column E. Copy a guest's link into your email or message to them.
-4. Added more guests later? Run **Make personal links** again. Existing links never change.
-
-When a guest opens their link, the RSVP form already shows their name, and shows their last reply if they sent one. A reply sent from a personal link can only be changed from that same link. Guests without their link can still type their name, but that can't overwrite a reply made from a link. The **Sent from** column on the RSVPs tab shows which way each reply came in.
+- Your own list of who's invited, one name per row in column A. The website never shows it.
+- When a reply's name matches a name in column A exactly, the **On guest list** column on the RSVPs tab shows it, so you can spot who hasn't replied yet. Replies that don't match (a nickname, or a name written in Chinese or Russian) are still saved.
+- Columns B to E from the earlier personal-link setup are no longer used. You can keep them as notes or delete them.
 
 ### If you change the script later
 
