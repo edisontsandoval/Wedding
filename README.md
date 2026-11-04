@@ -24,13 +24,15 @@ Wedding details and RSVP site for August 9, 2027 at Stonefields Estate, Carleton
 ### The Guest List tab
 
 - Column A: each guest's full name, the way you know them.
-- Column B: `Yes` if they may bring a plus-one, `No` (or blank) if not, or the plus-one's name if you already know it.
+- Column B: how many extra people they may bring. Blank or `0` = just them, `1` = a partner (`Yes` also counts as 1), `3`, `4` or `5` = a family. The form shows that many name boxes, each with a Child tick box.
+- Families: one row for the person who replies for everyone. Don't give the spouse or children their own rows, or the family could reply twice.
 - If this tab has names in it, only those guests can RSVP. If it's empty, anyone with the link can.
+- The **RSVPs** tab keeps one row per invitation: everyone coming with that guest in "Coming with them" (children marked "(child)"), plus Headcount, Adults and Children columns for totals.
 - Names are only checked by the script. They never appear in the website's code.
 
 ### Personal RSVP links
 
-1. Add your guests to the **Guest List** tab: name in column A, and in column B either `Yes`/`No` for a plus-one or the plus-one's name (it's then filled in on that guest's form).
+1. Add your guests to the **Guest List** tab: name in column A, and in column B the number of extra people they may bring (blank or `0` for one person, `1` for a partner, `3` to `5` for a family). For a family, add only the person who will reply for everyone.
 2. Reload the sheet. A **Wedding RSVPs** menu appears at the top. Choose **Make personal links**.
 3. Each guest gets a private code in column D and their own link in column E. Copy a guest's link into your email or message to them.
 4. Added more guests later? Run **Make personal links** again. Existing links never change.
